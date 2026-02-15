@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🫛أنا بالبستاشيو🫛</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="/_sdk/element_sdk.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&amp;display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Tajawal', sans-serif; }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(5deg); }
+    }
+    
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 0 20px rgba(147, 197, 114, 0.5); }
+      50% { box-shadow: 0 0 40px rgba(147, 197, 114, 0.8), 0 0 60px rgba(147, 197, 114, 0.4); }
+    }
+    
+    @keyframes gradient-shift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    
+    @keyframes bounce-in {
+      0% { transform: scale(0.3); opacity: 0; }
+      50% { transform: scale(1.05); }
+      70% { transform: scale(0.9); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    
+    @keyframes slide-up {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    
+    .float-animation { animation: float 3s ease-in-out infinite; }
+    .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+    .gradient-bg {
+      background: linear-gradient(-45deg, #93C572, #7CB342, #9DC183, #8BC34A);
+      background-size: 400% 400%;
+      animation: gradient-shift 8s ease infinite;
+    }
+    .bounce-in { animation: bounce-in 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55); }
+    .slide-up { animation: slide-up 0.6s ease-out forwards; }
+    
+    .profile-ring {
+      background: conic-gradient(from 0deg, #93C572, #7CB342, #9DC183, #8BC34A, #93C572);
+      padding: 5px;
+      border-radius: 50%;
+    }
+    
+    .video-card {
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+    .video-card:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(147, 197, 114, 0.3);
+    }
+    
+    .tiktok-btn {
+      background: linear-gradient(135deg, #93C572 0%, #7CB342 100%);
+      transition: all 0.3s ease;
+    }
+    .tiktok-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(147, 197, 114, 0.5);
+    }
+    
+    .pistachio-pattern {
+      background-image: 
+        radial-gradient(circle at 20% 80%, rgba(147, 197, 114, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(124, 179, 66, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(157, 193, 131, 0.08) 0%, transparent 30%);
+    }
+    
+    .webcraft-title {
+      background: linear-gradient(135deg, #93C572, #7CB342, #9DC183);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: 0 4px 20px rgba(147, 197, 114, 0.3);
+    }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="h-full">
+  <div id="app-wrapper" class="w-full h-full overflow-auto" style="background: linear-gradient(135deg, #f0f7e6 0%, #e8f5d9 50%, #dff0cc 100%);"><!-- Made by WebCraft - Header -->
+   <div class="gradient-bg py-6 text-center">
+    <h1 id="webcraft-header" class="text-4xl md:text-5xl font-black text-white drop-shadow-lg bounce-in">🫛أنا بالبستاشيو🫛</h1>
+   </div><!-- Main Content -->
+   <div class="pistachio-pattern min-h-full">
+    <div class="max-w-4xl mx-auto px-4 py-8"><!-- Site Title -->
+     <div class="text-center mb-8 slide-up" style="animation-delay: 0.1s;">
+      <h1 id="site-title">Made By WebCraft</h1>
+     </div><!-- Profile Section -->
+     <div class="flex flex-col items-center mb-12 slide-up" style="animation-delay: 0.2s;">
+      <div class="profile-ring pulse-glow mb-6">
+       <div class="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden bg-gradient-to-br from-green-200 to-green-400 flex items-center justify-center"><img src="blb.jpeg" alt="صورة سيف" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=\'text-6xl\'>🫛</span>';">
+       </div>
+      </div>
+      <div class="text-center bg-white/80 backdrop-blur-sm rounded-3xl p-6 shadow-xl max-w-lg">
+       <h2 id="creator-name" class="text-3xl font-bold text-green-700 mb-3">أهلاً، أنا سيف! 👋</h2>
+       <p id="bio-text" class="text-lg text-gray-700 leading-relaxed">صانع محتوى ترفيهي على تيك توك 🎬 <br>
+         بقدم محتوى كوميدي يخليك مبسوط! ❤️ <br>
+         تابعني وشاركني الرحلة! 🫛✨</p>
+      </div>
+     </div><!-- Featured Video -->
+     <div class="mb-12 slide-up" style="animation-delay: 0.3s;">
+      <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-6 shadow-xl">
+       <h3 class="text-2xl font-bold text-green-700 text-center mb-4">🖤</h3>
+       <div class="aspect-video rounded-2xl overflow-hidden bg-gradient-to-br from-green-100 to-green-200 flex items-center justify-center"><a href="https://www.tiktok.com/@1blbstashyo1/photo/7513960418029375413" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center gap-4 p-8 text-center hover:scale-105 transition-transform">
+         <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center shadow-lg">
+          <svg class="w-10 h-10 text-white ml-1" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z" />
+          </svg>
+         </div><span class="text-green-700 font-bold text-xl">اضغط لمشاهدة الفيديو على تيك توك 🫛</span> </a>
+       </div>
+      </div>
+     </div><!-- Best Videos Section -->
+     <div class="mb-12 slide-up" style="animation-delay: 0.4s;">
+      <h2 id="videos-section-title" class="text-4xl font-black text-center text-green-700 mb-8">🔥 أقوى الفيديوهات 🔥</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6"><!-- Video 1 --> <a href="https://vt.tiktok.com/ZSmk8s7b9/" target="_blank" rel="noopener noreferrer" class="video-card bg-white/90 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg">
+        <div class="aspect-square bg-gradient-to-br from-green-200 via-green-300 to-green-400 flex items-center justify-center relative">
+         <div class="absolute inset-0 flex items-center justify-center">
+          <div class="text-8xl">
+           
+          </div>
+         </div>
+         <div class="absolute bottom-4 left-4 right-4 bg-black/50 backdrop-blur-sm rounded-xl p-3">
+          <div class="flex items-center gap-2 text-white">
+           <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z" />
+           </svg><span class="font-bold">شاهد الآن</span>
+          </div>
+         </div>
+        </div>
+        <div class="p-4 text-center"><span class="text-green-700 font-bold"></span>
+        </div></a> <!-- Video 2 --> <a href="https://vt.tiktok.com/ZSmk8p5ae/" target="_blank" rel="noopener noreferrer" class="video-card bg-white/90 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg">
+        <div class="aspect-square bg-gradient-to-br from-green-300 via-green-400 to-green-500 flex items-center justify-center relative">
+         <div class="absolute inset-0 flex items-center justify-center">
+          <div class="text-8xl">
+           
+          </div>
+         </div>
+         <div class="absolute bottom-4 left-4 right-4 bg-black/50 backdrop-blur-sm rounded-xl p-3">
+          <div class="flex items-center gap-2 text-white">
+           <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z" />
+           </svg><span class="font-bold">شاهد الآن</span>
+          </div>
+         </div>
+        </div>
+        <div class="p-4 text-center"><span class="text-green-700 font-bold"> </span>
+        </div></a> <!-- Video 3 --> <a href="https://vt.tiktok.com/ZSmk8n5Mq/" target="_blank" rel="noopener noreferrer" class="video-card bg-white/90 backdrop-blur-sm rounded-2xl overflow-hidden shadow-lg">
+        <div class="aspect-square bg-gradient-to-br from-green-400 via-green-500 to-green-600 flex items-center justify-center relative">
+         <div class="absolute inset-0 flex items-center justify-center">
+          <div class="text-8xl">
+           
+          </div>
+         </div>
+         <div class="absolute bottom-4 left-4 right-4 bg-black/50 backdrop-blur-sm rounded-xl p-3">
+          <div class="flex items-center gap-2 text-white">
+           <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M8 5v14l11-7z" />
+           </svg><span class="font-bold">شاهد الآن</span>
+          </div>
+         </div>
+        </div>
+        <div class="p-4 text-center"><span class="text-green-700 font-bold"></span>
+        </div></a>
+      </div>
+     </div><!-- Follow Section with Second Image -->
+     <div class="mb-12 slide-up" style="animation-delay: 0.5s;">
+      <div class="bg-white/90 backdrop-blur-sm rounded-3xl p-8 shadow-xl">
+       <div class="flex flex-col md:flex-row items-center gap-8"><!-- Second Image -->
+        <div class="flex-shrink-0">
+         <div class="w-48 h-48 rounded-2xl overflow-hidden shadow-lg bg-gradient-to-br from-green-200 to-green-400 flex items-center justify-center"><img src="blbb.jpeg" alt="صورة سيف" class="w-full h-full object-cover" loading="lazy" onerror="this.style.display='none'; this.parentElement.innerHTML='<span class=\'text-6xl\'>🫛</span>';">
+         </div>
+        </div><!-- Follow CTA -->
+        <div class="flex-1 text-center md:text-right">
+         <h3 class="text-3xl font-bold text-green-700 mb-4">عجبك المحتوى؟ 🫛</h3>
+         <p class="text-gray-600 mb-6 text-lg">تابعني على تيك توك وخليك معايا في كل جديد!</p><a href="https://www.tiktok.com/@1blbstashyo1" target="_blank" rel="noopener noreferrer" class="tiktok-btn inline-flex items-center gap-3 px-8 py-4 rounded-full text-white font-bold text-xl shadow-lg">
+          <svg class="w-8 h-8" viewbox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z" />
+          </svg><span id="follow-button-text">تابعني على تيك توك</span> </a>
+        </div>
+       </div>
+      </div>
+     </div><!-- Stats Section -->
+     <div class="grid grid-cols-3 gap-4 mb-12 slide-up" style="animation-delay: 0.6s;">
+      <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg">
+       <div class="text-4xl mb-2">
+        🫛
+       </div>
+       <div class="text-2xl font-bold text-green-700">
+        محتوى
+       </div>
+       <div class="text-gray-500">
+        ترفيهي
+       </div>
+      </div>
+      <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg">
+       <div class="text-4xl mb-2">
+        😂
+       </div>
+       <div class="text-2xl font-bold text-green-700">
+        ضحك
+       </div>
+       <div class="text-gray-500">
+        مستمر
+       </div>
+      </div>
+      <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 text-center shadow-lg">
+       <div class="text-4xl mb-2">
+        ❤️
+       </div>
+       <div class="text-2xl font-bold text-green-700">
+        حب
+       </div>
+       <div class="text-gray-500">
+        من القلب
+       </div>
+      </div>
+     </div>
+    </div>
+   </div><!-- Made by WebCraft - Footer -->
+   <div class="gradient-bg py-8 text-center">
+    <h1 id="webcraft-footer" class="text-4xl md:text-5xl font-black text-white drop-shadow-lg">✨ Made by WebCraft ✨</h1>
+    <p class="text-white/80 mt-2 text-lg">صُنع بـ ❤️ لصانع المحتوى سيف</p>
+    <div class="flex justify-center gap-2 mt-4 text-2xl"><span class="float-animation" style="animation-delay: 0s;">🫛</span> <span class="float-animation" style="animation-delay: 0.4s;">🫛</span>
+    </div>
+   </div>
+  </div>
+  <script>
+    const defaultConfig = {
+      site_title: '🫛أنا بالبستاشيو🫛',
+      creator_name: 'أهلاً، أنا سيف! 👋',
+      bio_text: 'صانع محتوى ترفيهي على تيك توك 🎬\nبقدم محتوى كوميدي وممتع يخليك تضحك من قلبك! 😂\nتابعني وشاركني الرحلة! 🫛✨',
+      videos_section_title: '🔥 أقوى الفيديوهات 🔥',
+      follow_button_text: 'تابعني على تيك توك',
+      background_color: '#f0f7e6',
+      primary_color: '#93C572',
+      text_color: '#2d5016',
+      card_color: '#ffffff',
+      accent_color: '#7CB342'
+    };
+
+    async function onConfigChange(config) {
+      const siteTitleEl = document.getElementById('site-title');
+      const creatorNameEl = document.getElementById('creator-name');
+      const bioTextEl = document.getElementById('bio-text');
+      const videosSectionEl = document.getElementById('videos-section-title');
+      const followBtnEl = document.getElementById('follow-button-text');
+      
+      if (siteTitleEl) siteTitleEl.textContent = config.site_title || defaultConfig.site_title;
+      if (creatorNameEl) creatorNameEl.textContent = config.creator_name || defaultConfig.creator_name;
+      if (bioTextEl) bioTextEl.innerHTML = (config.bio_text || defaultConfig.bio_text).replace(/\n/g, '<br>');
+      if (videosSectionEl) videosSectionEl.textContent = config.videos_section_title || defaultConfig.videos_section_title;
+      if (followBtnEl) followBtnEl.textContent = config.follow_button_text || defaultConfig.follow_button_text;
+    }
+
+    function mapToCapabilities(config) {
+      return {
+        recolorables: [
+          {
+            get: () => config.background_color || defaultConfig.background_color,
+            set: (value) => { config.background_color = value; window.elementSdk.setConfig({ background_color: value }); }
+          },
+          {
+            get: () => config.primary_color || defaultConfig.primary_color,
+            set: (value) => { config.primary_color = value; window.elementSdk.setConfig({ primary_color: value }); }
+          },
+          {
+            get: () => config.text_color || defaultConfig.text_color,
+            set: (value) => { config.text_color = value; window.elementSdk.setConfig({ text_color: value }); }
+          },
+          {
+            get: () => config.card_color || defaultConfig.card_color,
+            set: (value) => { config.card_color = value; window.elementSdk.setConfig({ card_color: value }); }
+          },
+          {
+            get: () => config.accent_color || defaultConfig.accent_color,
+            set: (value) => { config.accent_color = value; window.elementSdk.setConfig({ accent_color: value }); }
+          }
+        ],
+        borderables: [],
+        fontEditable: undefined,
+        fontSizeable: undefined
+      };
+    }
+
+    function mapToEditPanelValues(config) {
+      return new Map([
+        ['site_title', config.site_title || defaultConfig.site_title],
+        ['creator_name', config.creator_name || defaultConfig.creator_name],
+        ['bio_text', config.bio_text || defaultConfig.bio_text],
+        ['videos_section_title', config.videos_section_title || defaultConfig.videos_section_title],
+        ['follow_button_text', config.follow_button_text || defaultConfig.follow_button_text]
+      ]);
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities,
+        mapToEditPanelValues
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9ce7dfb1859378d0',t:'MTc3MTE5MDY4NC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
